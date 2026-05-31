@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Projects | ESTATE Luxury Properties</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+    <!-- Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#eceef0",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#565e74",
+                    "on-secondary-fixed-variant": "#3a485c",
+                    "on-tertiary-container": "#cf6721",
+                    "surface-bright": "#f7f9fb",
+                    "on-primary": "#ffffff",
+                    "on-primary-container": "#7c839b",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#763300",
+                    "secondary-fixed": "#d5e3fd",
+                    "on-secondary-fixed": "#0d1c2f",
+                    "inverse-primary": "#bec6e0",
+                    "inverse-on-surface": "#eff1f3",
+                    "tertiary": "#000000",
+                    "on-surface": "#191c1e",
+                    "on-background": "#191c1e",
+                    "outline": "#76777d",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#c6c6cd",
+                    "secondary": "#515f74",
+                    "surface-container-low": "#f2f4f6",
+                    "primary": "#000000",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-surface-variant": "#45464d",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#d5e3fd",
+                    "on-tertiary-fixed": "#331200",
+                    "surface-container-high": "#e6e8ea",
+                    "on-primary-fixed": "#131b2e",
+                    "background": "#f7f9fb",
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#131b2e",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#b9c7e0",
+                    "tertiary-fixed": "#ffdbca",
+                    "surface-variant": "#e0e3e5",
+                    "inverse-surface": "#2d3133",
+                    "primary-fixed": "#dae2fd",
+                    "primary-fixed-dim": "#bec6e0",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "on-error-container": "#93000a",
+                    "surface-dim": "#d8dadc",
+                    "tertiary-fixed-dim": "#ffb68e",
+                    "on-secondary-container": "#57657b",
+                    "surface": "#f7f9fb",
+                    "tertiary-container": "#331200"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit-xs": "4px",
+                    "margin-desktop": "64px",
+                    "margin-mobile": "20px",
+                    "unit-lg": "24px",
+                    "gutter": "32px",
+                    "unit-xl": "48px",
+                    "unit-md": "16px",
+                    "container-max": "1280px",
+                    "unit-sm": "8px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-xl": ["Playfair Display"],
+                    "headline-xl-mobile": ["Playfair Display"],
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-xl": ["60px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-xl-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .project-card:hover .project-image {
+            transform: scale(1.05);
+        }
+        .project-image {
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full bg-surface/70 backdrop-blur-xl dark:bg-surface-dim/70 border-b border-outline-variant/30 shadow-sm z-50" id="main-nav">
+    <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit-md max-w-container-max mx-auto w-full">
+        <a href="index.html" class="font-headline-md text-headline-md font-bold tracking-tight text-primary dark:text-primary-fixed cursor-pointer">ESTATE</a>
+        <div class="hidden md:flex items-center gap-unit-lg">
+            <a class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-on-tertiary-container transition-colors duration-300 cursor-pointer active:opacity-80" href="index.html">Home</a>
+            <a class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-on-tertiary-container transition-colors duration-300 cursor-pointer active:opacity-80" href="about.html">About</a>
+            <a class="font-body-md text-body-md text-primary dark:text-primary-fixed border-b-2 border-on-tertiary-container pb-1 cursor-pointer active:opacity-80" href="projects.html">Projects</a>
+            <a class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-on-tertiary-container transition-colors duration-300 cursor-pointer active:opacity-80" href="contact.html">Contact</a>
+        </div>
+        <div class="flex items-center gap-unit-md">
+            <a href="login.html" class="bg-primary text-on-primary px-unit-lg py-unit-sm font-label-sm uppercase tracking-widest hover:opacity-90 transition-all inline-block text-center">
+                Login
+            </a>
+            <button class="md:hidden p-2" id="menu-toggle">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="hidden md:hidden bg-surface border-b border-outline-variant/30 px-margin-mobile py-unit-md space-y-unit-md" id="mobile-menu">
+        <a class="block font-body-md text-on-surface-variant" href="index.html">Home</a>
+        <a class="block font-body-md text-on-surface-variant" href="about.html">About</a>
+        <a class="block font-body-md text-primary" href="projects.html">Projects</a>
+        <a class="block font-body-md text-on-surface-variant" href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<main class="pt-[120px] pb-unit-xl">
+    <!-- Hero Section -->
+    <header class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-unit-xl">
+        <div class="max-w-3xl">
+            <span class="font-label-sm text-on-tertiary-container tracking-[0.2em] uppercase mb-unit-xs block">Portfolio</span>
+            <h1 class="font-headline-xl text-headline-xl text-primary mb-unit-md">Curated Living Spaces</h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant">Explore our collection of architectural masterpieces, ranging from upcoming visionary concepts to completed heritage landmarks.</p>
+        </div>
+    </header>
+
+    <!-- Filter Tabs -->
+    <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-unit-lg">
+        <div class="flex gap-unit-lg border-b border-outline-variant/30 overflow-x-auto whitespace-nowrap scrollbar-hide">
+            <button class="font-label-sm pb-unit-sm border-b-2 border-primary text-primary transition-all duration-300" id="tab-ongoing" onclick="switchTab('ongoing')">ONGOING</button>
+            <button class="font-label-sm pb-unit-sm border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-all duration-300" id="tab-upcoming" onclick="switchTab('upcoming')">UPCOMING</button>
+            <button class="font-label-sm pb-unit-sm border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-all duration-300" id="tab-past" onclick="switchTab('past')">PAST PROJECTS</button>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter" id="project-container">
+        <!-- Ongoing Project 1 (Featured) -->
+        <div class="md:col-span-8 group relative overflow-hidden bg-surface-container-low transition-all duration-500 hover:shadow-xl ongoing-item rounded-lg">
+            <div class="aspect-[16/9] overflow-hidden">
+                <img class="project-image w-full h-full object-cover" data-alt="A grand architectural rendering of a modern luxury mansion." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDopv1Q9yR17mulyaMX7hWR5hL3yEGUd3NPBhdD_trVK3NWvF483XBnE4K57t5h7EljfUNsmOOfGJM66n_K0XPIR14_jcH1lwPflPZMZ0aT31n8X7SXzm1U7FlTpSuOypx8s5N2vXKnWV_hbTmwUWKVqX_UtcFMcefVZwtXsverye5omTWwtoOiMLUKG71eOjgl01oY1_i7wVvja3pvKA6FZmrECNZAe39T0b2SQSO6OesDsf-yshGyiBeAzhTVCXCM9URAWzh1NmCC"/>
+            </div>
+            <div class="p-unit-lg">
+                <div class="flex justify-between items-start mb-unit-sm">
+                    <h3 class="font-headline-md text-headline-md text-primary">The Azure Residencies</h3>
+                    <span class="font-label-sm bg-primary-container text-on-primary-container px-unit-sm py-1 rounded-sm">ONGOING</span>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-unit-lg max-w-2xl">A coastal masterpiece redefining waterfront luxury with seamless indoor-outdoor living, featuring private infinity pools and 270-degree ocean views in the heart of the Riviera.</p>
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-unit-md border-t border-outline-variant/30 pt-unit-md">
+                    <div class="flex items-center gap-unit-md">
+                        <div class="w-12 h-12 rounded-full overflow-hidden">
+                            <img class="w-full h-full object-cover" data-alt="Senior real estate advisor Alexander Vance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBClvQPYz-WkpKRiIPUSrC3IgpO2MDPVzT-Du34fWeOMJvYh9mIcztjO1Y3Q0qdiMcjx3xRB5REUf42k9qDmxzjqM4s5Y7SljI9ZLGswTHiBi4tl2C4EO_DIO1OUjT6BVeU7M6YmikMaFlG4tv8up1ZVpWny8NaLfa8Vty7K_lau8D2kddZe15n2jbDhslcMdcLEKi8EKk0XSL-Cmh-W46QebdbOcUUW_9clSCWR4hiEEWU5PET269YsSPT3fYrv9TMYCV8NpWqlI4e"/>
+                        </div>
+                        <div>
+                            <p class="font-label-sm text-primary">Alexander Vance</p>
+                            <p class="text-[12px] text-on-surface-variant">Senior Portfolio Advisor</p>
+                        </div>
+                    </div>
+                    <a href="contact.html?project=azure" class="border border-primary px-unit-lg py-unit-sm font-label-sm hover:bg-primary hover:text-on-primary transition-all text-center inline-block">
+                        CONTACT ADVISOR
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ongoing Project 2 -->
+        <div class="md:col-span-4 group bg-surface-container-low transition-all duration-500 hover:shadow-xl ongoing-item rounded-lg flex flex-col justify-between">
+            <div class="aspect-square overflow-hidden">
+                <img class="project-image w-full h-full object-cover" data-alt="A minimalist skyscraper." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa1Qn9j9ezks2VoanUFNHJTpKI5U9HWpolXj-EHWyU2Ojp1PEBwuZSjltQ2TfbxRigBKVq80pHSBycJKaidWIM8K-71laQHWbpXOYQC_nJ56lFSHfxRF3ErnGtuACiqGefQ2E-m0awAaenkbfuNmn_-TDvW7Lpu97CwygGaN1kbWyGUDkHhvYyy3WHiXWLDjzgKjJ-806paRXComlnmKyCPlCoJCdkwBVIo7OWP8iDUhk7zm6o4gGsCiy08gTtvAKsS-1XWb3IMf9D"/>
+            </div>
+            <div class="p-unit-lg flex-grow flex flex-col justify-between">
+                <div>
+                    <h3 class="font-headline-md text-[24px] text-primary mb-unit-xs">Summit Peaks</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-unit-md">Vertical luxury in the urban core, featuring sky gardens and concierge living.</p>
+                </div>
+                <div class="border-t border-outline-variant/30 pt-unit-md flex items-center justify-between">
+                    <p class="font-label-sm text-primary">Marcus Thorne</p>
+                    <a href="contact.html?project=summit" class="material-symbols-outlined text-primary cursor-pointer">arrow_forward</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Upcoming (Hidden by default) -->
+        <div class="md:col-span-6 group bg-surface-container-low transition-all duration-500 hover:shadow-xl upcoming-item hidden rounded-lg">
+            <div class="aspect-[4/3] overflow-hidden">
+                <img class="project-image w-full h-full object-cover" data-alt="An eco-luxury retreat in a pine forest." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuCzvwM0WQJzxQdgTXHzmHlFK8Vz3fBWAQ0-WrO9wWYeDjZEYJ__dABOhSHr2wEqsJE6fIBuMqnhNevWU0NXL-36o2R24YdmzIDtY0N2swSCeI5YrgGjk7m1KvONQmDzlBmw7lC37UrAJyLfaXzs2QXIP4IbQX4ixouzsPOaPWKTY1ldIkx3OhliR9hHxBFdRC7yoOCMiE0gBb5V7GQf-5tyIsYnxdvHZ2u6uhNDq1fZfy8e9ehhH84O33j9RgkCeP0jHw3K2LF5VE"/>
+            </div>
+            <div class="p-unit-lg">
+                <div class="flex justify-between items-start mb-unit-sm">
+                    <h3 class="font-headline-md text-headline-md text-primary">The Obsidian Grove</h3>
+                    <span class="font-label-sm border border-on-tertiary-container text-on-tertiary-container px-unit-sm py-1 rounded-sm">PRE-LAUNCH</span>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-unit-md">An exclusive enclave of 12 private villas integrated into the mountainside forest landscape.</p>
+                <a href="contact.html?project=obsidian" class="w-full border border-primary px-unit-lg py-unit-sm font-label-sm hover:bg-primary hover:text-on-primary transition-all text-center inline-block">REGISTER INTEREST</a>
+            </div>
+        </div>
+
+        <div class="md:col-span-6 group bg-surface-container-low transition-all duration-500 hover:shadow-xl upcoming-item hidden rounded-lg">
+            <div class="aspect-[4/3] overflow-hidden">
+                <img class="project-image w-full h-full object-cover" data-alt="A luxurious modern Mediterranean villa." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRjUw9zYKt0kYRDCS_LgbxQc2smFw5GTZbXzebu75HGAjyNzutXlcUYgf-_YCL48dk8mtnTfm8zGylzff10GplFztkbaCE3xxpZTH3F29eOxevNWgwP2DG-YsVwIvL6dcv_SWZy966P2-2i7Dbod0nHAvUw_nITtgAx07BwcAjfwPOw2Gb63UASj5LsBilLpIxZnbmJ21k8UFeQDCWaSU9KpxGItVP5swJlaCQRd0PJKuu6PUYaRoaHMdhBhwG_RtP0Hm9tFPKH5kB"/>
+            </div>
+            <div class="p-unit-lg">
+                <div class="flex justify-between items-start mb-unit-sm">
+                    <h3 class="font-headline-md text-headline-md text-primary">Solaris Estate</h3>
+                    <span class="font-label-sm border border-on-tertiary-container text-on-tertiary-container px-unit-sm py-1 rounded-sm">CONCEPTUAL</span>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-unit-md">A net-zero energy luxury development harnessing solar power and passive cooling architecture.</p>
+                <a href="contact.html?project=solaris" class="w-full border border-primary px-unit-lg py-unit-sm font-label-sm hover:bg-primary hover:text-on-primary transition-all text-center inline-block">VIEW BROCHURE</a>
+            </div>
+        </div>
+
+        <!-- Past (Hidden by default) -->
+        <div class="md:col-span-4 group bg-surface-container-low transition-all duration-500 hover:shadow-xl past-item hidden rounded-lg flex flex-col justify-between">
+            <div class="aspect-[3/4] overflow-hidden">
+                <img class="project-image w-full h-full object-cover" data-alt="Brutalist-inspired completed complex." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzlCukZ4zOg71n2yxHUX8mR4ZJ7swIIzDweX3N821WDhbFwAKsH3CSyxO4v3IYBK_lu_x9lvCUjjTlBFRFFQI3kkGqcK6X3kc5bvf0_Obg9Q9L8Qp0HnMzUA_9z_U2D8gQ4jKO-7jqNNBwARMe18sMz5cGK952JEVQHTVK2d4soikbxEkSbB6Z9aMX8c-fcMpAkBN0bkx9eC9re2BYrb4_oQ1ASbPdHUUf1EVUK3ZNfn8ZjOOtMTvPUiVKti1KhiODbZXwlKWD5FGh"/>
+            </div>
+            <div class="p-unit-lg flex-grow flex flex-col justify-between">
+                <div>
+                    <h3 class="font-headline-md text-[24px] text-primary mb-unit-xs">The Maven Lofts</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-unit-sm">Completed 2022. Award-winning industrial conversion in the Heritage District.</p>
+                </div>
+                <div class="pt-unit-md border-t border-outline-variant/30 flex items-center justify-between">
+                    <span class="font-label-sm text-primary uppercase border-b border-primary">SOLD OUT</span>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-inverse-surface border-t border-outline-variant">
+    <div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-unit-xl max-w-container-max mx-auto">
+        <div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed mb-unit-lg md:mb-0">ESTATE</div>
+        <div class="flex flex-col md:flex-row gap-unit-lg text-center md:text-left mb-unit-lg md:mb-0">
+            <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+            <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+            <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Cookie Policy</a>
+        </div>
+        <div class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface">
+            © 2024 Estate Luxury Properties. All rights reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Scroll interaction for nav
+    window.addEventListener('scroll', () => {
+        const nav = document.getElementById('main-nav');
+        if (window.scrollY > 50) {
+            nav.classList.add('py-2');
+            nav.classList.remove('py-unit-md');
+        } else {
+            nav.classList.add('py-unit-md');
+            nav.classList.remove('py-2');
+        }
+    });
+
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    }
+
+    function switchTab(type) {
+        // Hide all items
+        document.querySelectorAll('.ongoing-item, .upcoming-item, .past-item').forEach(el => {
+            el.classList.add('hidden');
+        });
+
+        // Show selected items
+        document.querySelectorAll(`.${type}-item`).forEach(el => {
+            el.classList.remove('hidden');
+        });
+
+        // Update Tab styles
+        const tabs = ['ongoing', 'upcoming', 'past'];
+        tabs.forEach(t => {
+            const tabEl = document.getElementById(`tab-${t}`);
+            if (t === type) {
+                tabEl.classList.add('border-primary', 'text-primary');
+                tabEl.classList.remove('border-transparent', 'text-on-surface-variant');
+            } else {
+                tabEl.classList.remove('border-primary', 'text-primary');
+                tabEl.classList.add('border-transparent', 'text-on-surface-variant');
+            }
+        });
+
+        // Re-animate opacity
+        const container = document.getElementById('project-container');
+        container.classList.add('opacity-0');
+        setTimeout(() => {
+            container.classList.remove('opacity-0');
+            container.classList.add('opacity-100', 'transition-opacity', 'duration-500');
+        }, 50);
+    }
+
+    // Add some micro-interactions for buttons
+    document.querySelectorAll('button').forEach(button => {
+        button.addEventListener('mousedown', () => {
+            button.style.transform = 'scale(0.98)';
+        });
+        button.addEventListener('mouseup', () => {
+            button.style.transform = 'scale(1)';
+        });
+    });
+</script>
+</body>
+</html>

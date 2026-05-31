@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Contact ESTATE | Luxury Real Estate</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+    <!-- Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Tailwind Config -->
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#eceef0",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#565e74",
+                    "on-secondary-fixed-variant": "#3a485c",
+                    "on-tertiary-container": "#cf6721",
+                    "surface-bright": "#f7f9fb",
+                    "on-primary": "#ffffff",
+                    "on-primary-container": "#7c839b",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#763300",
+                    "secondary-fixed": "#d5e3fd",
+                    "on-secondary-fixed": "#0d1c2f",
+                    "inverse-primary": "#bec6e0",
+                    "inverse-on-surface": "#eff1f3",
+                    "tertiary": "#000000",
+                    "on-surface": "#191c1e",
+                    "on-background": "#191c1e",
+                    "outline": "#76777d",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#c6c6cd",
+                    "secondary": "#515f74",
+                    "surface-container-low": "#f2f4f6",
+                    "primary": "#000000",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-surface-variant": "#45464d",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#d5e3fd",
+                    "on-tertiary-fixed": "#331200",
+                    "surface-container-high": "#e6e8ea",
+                    "on-primary-fixed": "#131b2e",
+                    "background": "#f7f9fb",
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#131b2e",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#b9c7e0",
+                    "tertiary-fixed": "#ffdbca",
+                    "surface-variant": "#e0e3e5",
+                    "inverse-surface": "#2d3133",
+                    "primary-fixed": "#dae2fd",
+                    "primary-fixed-dim": "#bec6e0",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "on-error-container": "#93000a",
+                    "surface-dim": "#d8dadc",
+                    "tertiary-fixed-dim": "#ffb68e",
+                    "on-secondary-container": "#57657b",
+                    "surface": "#f7f9fb",
+                    "tertiary-container": "#331200"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit-xs": "4px",
+                    "margin-desktop": "64px",
+                    "margin-mobile": "20px",
+                    "unit-lg": "24px",
+                    "gutter": "32px",
+                    "unit-xl": "48px",
+                    "unit-md": "16px",
+                    "container-max": "1280px",
+                    "unit-sm": "8px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-xl": ["Playfair Display"],
+                    "headline-xl-mobile": ["Playfair Display"],
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-xl": ["60px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-xl-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        select {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%2345464d'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1rem center;
+            background-size: 1.25em;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full bg-surface/70 backdrop-blur-xl z-50 border-b border-outline-variant/30 shadow-sm" id="main-nav">
+    <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit-md max-w-container-max mx-auto w-full">
+        <a href="index.html" class="font-headline-md text-headline-md font-bold tracking-tight text-primary">ESTATE</a>
+        <!-- Desktop Nav -->
+        <div class="hidden md:flex gap-gutter items-center">
+            <a class="font-body-md text-body-md text-on-surface-variant hover:text-on-tertiary-container transition-colors duration-300 cursor-pointer active:opacity-80" href="index.html">Home</a>
+            <a class="font-body-md text-body-md text-on-surface-variant hover:text-on-tertiary-container transition-colors duration-300 cursor-pointer active:opacity-80" href="about.html">About</a>
+            <a class="font-body-md text-body-md text-on-surface-variant hover:text-on-tertiary-container transition-colors duration-300 cursor-pointer active:opacity-80" href="projects.html">Projects</a>
+            <a class="font-body-md text-body-md text-primary border-b-2 border-on-tertiary-container pb-1 cursor-pointer active:opacity-80" href="contact.html">Contact</a>
+            <a href="login.html" class="ml-unit-lg px-unit-lg py-unit-xs border border-outline text-on-surface font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300 inline-block text-center">Login</a>
+        </div>
+        <!-- Mobile Menu Toggle -->
+        <button class="md:hidden p-unit-xs" id="menu-toggle">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="hidden md:hidden bg-surface border-b border-outline-variant/30 px-margin-mobile py-unit-md space-y-unit-md" id="mobile-menu">
+        <a class="block font-body-md text-on-surface-variant" href="index.html">Home</a>
+        <a class="block font-body-md text-on-surface-variant" href="about.html">About</a>
+        <a class="block font-body-md text-on-surface-variant" href="projects.html">Projects</a>
+        <a class="block font-body-md text-primary" href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<main class="pt-32 pb-unit-xl">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+        <!-- Hero Header -->
+        <header class="reveal mb-unit-xl">
+            <h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-primary mb-unit-sm">Get in Touch</h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Connect with our specialized advisors to discover exclusive luxury properties curated for your lifestyle.</p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start">
+            <!-- Left Column: Contact Info -->
+            <section class="md:col-span-5 reveal space-y-unit-xl" style="transition-delay: 100ms;">
+                <!-- Office Details -->
+                <div class="space-y-unit-lg">
+                    <div class="group flex items-start gap-unit-md p-unit-lg bg-surface-container-low rounded-lg transition-all duration-500 hover:shadow-sm">
+                        <div class="bg-primary-container p-unit-sm rounded-full flex items-center justify-center">
+                            <span class="material-symbols-outlined text-primary-fixed" data-icon="location_on">location_on</span>
+                        </div>
+                        <div>
+                            <h3 class="font-label-sm text-label-sm uppercase text-on-primary-container mb-unit-xs">Global Headquarters</h3>
+                            <p class="font-body-md text-body-md text-on-surface">1200 Avenue of the Stars,<br/>Suite 4500, Los Angeles, CA 90067</p>
+                        </div>
+                    </div>
+                    <div class="group flex items-start gap-unit-md p-unit-lg bg-surface-container-low rounded-lg transition-all duration-500 hover:shadow-sm">
+                        <div class="bg-primary-container p-unit-sm rounded-full flex items-center justify-center">
+                            <span class="material-symbols-outlined text-primary-fixed" data-icon="call">call</span>
+                        </div>
+                        <div>
+                            <h3 class="font-label-sm text-label-sm uppercase text-on-primary-container mb-unit-xs">Direct Line</h3>
+                            <p class="font-body-md text-body-md text-on-surface">+1 (310) 555-0192</p>
+                            <p class="font-label-sm text-label-sm text-on-surface-variant">Mon - Fri, 9am - 6pm PST</p>
+                        </div>
+                    </div>
+                    <div class="group flex items-start gap-unit-md p-unit-lg bg-surface-container-low rounded-lg transition-all duration-500 hover:shadow-sm">
+                        <div class="bg-primary-container p-unit-sm rounded-full flex items-center justify-center">
+                            <span class="material-symbols-outlined text-primary-fixed" data-icon="mail">mail</span>
+                        </div>
+                        <div>
+                            <h3 class="font-label-sm text-label-sm uppercase text-on-primary-container mb-unit-xs">Inquiries</h3>
+                            <p class="font-body-md text-body-md text-on-surface">concierge@estate-luxury.com</p>
+                            <p class="font-body-md text-body-md text-on-surface">partnerships@estate-luxury.com</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Map/Image Element -->
+                <div class="relative h-64 w-full overflow-hidden rounded-xl group shadow-md">
+                    <img alt="Luxury Office Building" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A cinematic, low-angle shot of a sleek, modern glass skyscraper." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbuPY9k8cHhgdoiIB7VFF_6RMlbT2VgOWZVxVMO42JHj8U--lPAcSiWLi18yx0hrKPz4Fg_HOjyhm1lrFQOuJDlLtyi4IjTTm3zFmDMcw5kJRjmwpsdAucfMfK9L7MO0rq8EXkPYBe5v6GmwlvuBa0zOwdd3vGh86VfJEbxOxtSlqt8Szp-bdPHuFt9sotP674oPS5ii0JbcShuOhBcXPNhuQr1jtF7qaXCT5zPilFxDrLqjvgRJMhHr7MufyermFkq07Wd4vwpO0R"/>
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent flex items-end p-unit-lg">
+                        <span class="text-on-primary font-label-sm tracking-widest uppercase">View Private Showroom</span>
+                    </div>
+                </div>
+            </section>
+            <!-- Right Column: Form -->
+            <section class="md:col-span-7 reveal" style="transition-delay: 300ms;">
+                <div class="glass-panel p-unit-xl rounded-xl border border-outline-variant shadow-lg">
+                    <form class="grid grid-cols-1 md:grid-cols-2 gap-unit-lg" id="contactForm">
+                        <div class="md:col-span-1">
+                            <label class="block font-label-sm text-label-sm uppercase text-on-surface-variant mb-unit-xs" for="name">Full Name</label>
+                            <input class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant focus:ring-0 focus:border-on-tertiary-container transition-all py-unit-sm px-0 font-body-md" id="name" placeholder="Enter your name" required="" type="text"/>
+                        </div>
+                        <div class="md:col-span-1">
+                            <label class="block font-label-sm text-label-sm uppercase text-on-surface-variant mb-unit-xs" for="email">Email Address</label>
+                            <input class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant focus:ring-0 focus:border-on-tertiary-container transition-all py-unit-sm px-0 font-body-md" id="email" placeholder="email@example.com" required="" type="email"/>
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="block font-label-sm text-label-sm uppercase text-on-surface-variant mb-unit-xs" for="project">Project of Interest</label>
+                            <select class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant focus:ring-0 focus:border-on-tertiary-container transition-all py-unit-sm px-0 font-body-md text-on-surface cursor-pointer" id="project">
+                                <option disabled="" selected="" value="">Select a portfolio piece</option>
+                                <option value="azure">Azure Residences - Malibu</option>
+                                <option value="summit">Summit Peaks - Aspen</option>
+                                <option value="obsidian">Obsidian Grove - Aspen</option>
+                                <option value="solaris">Solaris Estate - Mediterranean</option>
+                            </select>
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="block font-label-sm text-label-sm uppercase text-on-surface-variant mb-unit-xs" for="message">Your Message</label>
+                            <textarea class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant focus:ring-0 focus:border-on-tertiary-container transition-all py-unit-sm px-0 font-body-md resize-none" id="message" placeholder="How can we assist you with your investment?" required="" rows="4"></textarea>
+                        </div>
+                        <div class="md:col-span-2 pt-unit-md">
+                            <button class="group relative overflow-hidden w-full md:w-auto px-12 py-unit-md bg-primary text-on-primary font-label-sm uppercase tracking-[0.2em] transition-all hover:bg-primary/90 active:scale-[0.98]" type="submit">
+                                <span class="relative z-10">Submit Inquiry</span>
+                                <div class="absolute inset-0 bg-on-tertiary-container opacity-0 group-hover:opacity-10 transition-opacity"></div>
+                            </button>
+                            <p class="mt-unit-md text-label-sm text-on-tertiary-container hidden" id="formFeedback">Thank you. A senior consultant will reach out shortly.</p>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-surface-container-highest border-t border-outline-variant w-full mt-unit-xl">
+    <div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-unit-xl max-w-container-max mx-auto">
+        <div class="font-headline-md text-headline-md text-primary mb-unit-md md:mb-0">ESTATE</div>
+        <div class="flex flex-col items-center md:items-end gap-unit-sm">
+            <div class="flex gap-unit-lg mb-unit-xs">
+                <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+                <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+                <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Cookie Policy</a>
+            </div>
+            <p class="font-body-md text-body-md text-on-surface-variant">© 2024 Estate Luxury Properties. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Scroll Animation Observer
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Scroll interaction for nav
+    window.addEventListener('scroll', () => {
+        const nav = document.getElementById('main-nav');
+        if (window.scrollY > 50) {
+            nav.classList.add('py-2');
+            nav.classList.remove('py-unit-md');
+        } else {
+            nav.classList.add('py-unit-md');
+            nav.classList.remove('py-2');
+        }
+    });
+
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    }
+
+    // Pre-select project from URL param
+    const urlParams = new URLSearchParams(window.location.search);
+    const projParam = urlParams.get('project');
+    if (projParam) {
+        const projSelect = document.getElementById('project');
+        if (projSelect) {
+            projSelect.value = projParam;
+        }
+    }
+
+    // Form Handling
+    const contactForm = document.getElementById('contactForm');
+    const feedback = document.getElementById('formFeedback');
+
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        // Premium Button Animation
+        const btn = contactForm.querySelector('button');
+        const originalText = btn.innerHTML;
+        btn.innerHTML = '<span class="material-symbols-outlined animate-spin">progress_activity</span>';
+        btn.disabled = true;
+
+        setTimeout(() => {
+            btn.innerHTML = '<span class="material-symbols-outlined">check</span>';
+            feedback.classList.remove('hidden');
+            contactForm.reset();
+            
+            setTimeout(() => {
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+            }, 3000);
+        }, 1500);
+    });
+
+    // Subtle Parallax on Mouse Move for the Card
+    document.addEventListener('mousemove', (e) => {
+        const panels = document.querySelectorAll('.glass-panel');
+        const mouseX = e.clientX / window.innerWidth - 0.5;
+        const mouseY = e.clientY / window.innerHeight - 0.5;
+
+        panels.forEach(panel => {
+            panel.style.transform = `perspective(1000px) rotateY(${mouseX * 2}deg) rotateX(${mouseY * -2}deg)`;
+        });
+    });
+</script>
+</body>
+</html>
